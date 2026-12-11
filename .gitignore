@@ -1,0 +1,39 @@
+
+# Maven build files
+**/target/
+
+# Java compiled files
+*.class
+*.jar
+*.war
+
+# Environment files
+.env
+.env.*
+!.env.example
+!.env.example.*
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# VS Code
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Log files
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.swp
