@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Community Hall Booking System
 **Student:** PARTHIB MANDAL  
 **University Roll No.:** 12130824040
@@ -105,3 +106,7 @@ mvn exec:java
 - This is an educational mini-project, not a production booking platform.
 - The application has no login/payment module; it focuses on hall and booking operations.
 - Do not commit real database passwords to a public repository. Change the sample password before deployment.
+=======
+# community-hall-booking-system
+A web-based platform for browsing, reserving, and managing community hall bookings online
+>>>>>>> bd3a742fe492b3f78a46cc27e3924b90cc81018f
